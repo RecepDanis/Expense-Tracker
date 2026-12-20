@@ -113,7 +113,7 @@ CI (`.github/workflows/flutter.yml`) imzalı APK için şu secret'ları kullanı
 
 > ⚠️ Telefondaki verileri korumak için güncellemeyi `adb install -r app-release.apk` ile yapın. `flutter install` önce uygulamayı kaldırır ve **kayıtları siler**.
 
----
+-----
 
 ## Geliştirme
 
