@@ -161,7 +161,7 @@ flutter test screenshots/readme_screenshots_test.dart   # docs/screenshots/ alt�
 
 Uygulama simgesi için `assets/icon/` içindeki görseli değiştirip `dart run flutter_launcher_icons` çalıştırın.
 
----
+--
 
 ## Lisans
 
